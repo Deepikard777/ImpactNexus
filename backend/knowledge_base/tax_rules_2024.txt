@@ -1,0 +1,55 @@
+# backend/knowledge_base/tax_rules_2024.txt
+# (Create this file with the following content)
+
+INDIAN INCOME TAX RULES FY 2024-25
+====================================
+
+OLD TAX REGIME - SLABS (with deductions allowed):
+- Up to ₹2,50,000: Nil
+- ₹2,50,001 - ₹5,00,000: 5%
+- ₹5,00,001 - ₹10,00,000: 20%
+- Above ₹10,00,000: 30%
+- Surcharge: 10% for income >50L, 15% for >1Cr, 25% for >2Cr, 37% for >5Cr
+- Health & Education Cess: 4% on tax + surcharge
+
+NEW TAX REGIME - SLABS (FY 2024-25, no deductions):
+- Up to ₹3,00,000: Nil
+- ₹3,00,001 - ₹6,00,000: 5%
+- ₹6,00,001 - ₹9,00,000: 10%
+- ₹9,00,001 - ₹12,00,000: 15%
+- ₹12,00,001 - ₹15,00,000: 20%
+- Above ₹15,00,000: 30%
+- Standard deduction: ₹75,000 allowed in new regime
+- Rebate u/s 87A: Full rebate up to ₹7,00,000 income
+
+SECTION 80C - MAX ₹1,50,000 DEDUCTION:
+Eligible investments: PPF, ELSS, Life Insurance Premium,
+NSC, Tax-saving FD (5yr), NPS (Tier-1), Tuition fees,
+Principal repayment of home loan, SCSS, Sukanya Samriddhi
+
+SECTION 80D - HEALTH INSURANCE:
+- Self + family: ₹25,000
+- Self + family + parents (below 60): ₹50,000
+- If parents are senior citizens: ₹75,000 (max ₹1,00,000 total)
+
+HRA EXEMPTION CALCULATION:
+Exempt amount = minimum of:
+1. Actual HRA received
+2. Rent paid - 10% of basic salary
+3. 50% of basic salary (metro) or 40% (non-metro)
+
+SECTION 80E - EDUCATION LOAN:
+Full deduction on interest paid for 8 years, no limit.
+
+SECTION 80G - DONATIONS:
+100% or 50% deduction depending on the organization.
+PM Relief Fund: 100% without limit.
+
+SECTION 24(b) - HOME LOAN INTEREST:
+Self-occupied: Max ₹2,00,000
+Let-out property: No limit
+
+NPS - SECTION 80CCD:
+80CCD(1): 10% of salary within 80C limit
+80CCD(1B): Additional ₹50,000 over 80C limit
+80CCD(2): Employer contribution - no limit
