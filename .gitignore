@@ -1,42 +1,46 @@
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Next.js Build Output
+.next/
+frontend/.next/
+out/
+frontend/out/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
 
 # Virtual environments
 venv/
 .venv/
 env/
 
-# VS Code settings
+# VS Code & IDE settings
 .vscode/
+.idea/
 
-# Environment variables
-.env
-
-# Database files
+# Database & Storage
 *.db
 *.sqlite3
-
-# Chroma vector database
+taxtwin.db
 chroma_db/
-
-# Upload files
+knowledge_base/chroma
 uploads/
 
-# Python build files
+# Python cache & build files
+__pycache__/
+*.pyc
 build/
 dist/
 *.egg-info/
 
 # Logs
 *.log
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Temporary files
-*.tmp
-*.swp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
