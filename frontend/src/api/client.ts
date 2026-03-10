@@ -1,14 +1,15 @@
 import axios from "axios";
 
 /* --------------------------------
-   AXIOS BASE CLIENT
+   AXIOS BASE CLIENT (Relative /api)
 -------------------------------- */
 
 const api = axios.create({
-  baseURL: "http://localhost:8000/api",
+  baseURL: "/api",
   headers: {
     "Content-Type": "application/json",
   },
+  timeout: 10000,
 });
 
 /* --------------------------------
@@ -16,25 +17,18 @@ const api = axios.create({
 -------------------------------- */
 
 export const chatAPI = {
-
   sendMessage: (
     message: string,
     userId: number = 1,
     sessionId: number | null = null,
     docId: number | null = null
   ) =>
-    api.post("/chat/message", {
+    api.post("/chat", {
       message: message,
       user_id: userId,
       session_id: sessionId,
       doc_id: docId,
     }),
-
-  getSessions: (userId: number = 1) =>
-    api.get(`/chat/sessions/${userId}`),
-
-  getHistory: (sessionId: number) =>
-    api.get(`/chat/history/${sessionId}`),
 };
 
 /* --------------------------------
@@ -43,10 +37,10 @@ export const chatAPI = {
 
 export const profileAPI = {
   save: (data: any) =>
-    api.post("/profile/", data),
+    api.post("/profile", data),
 
   get: (userId: number = 1) =>
-    api.get(`/profile/${userId}`),
+    api.get(`/profile?userId=${userId}`),
 };
 
 /* --------------------------------
@@ -54,12 +48,18 @@ export const profileAPI = {
 -------------------------------- */
 
 export const documentAPI = {
-  upload: (file: File) => {
-
+  upload: (file: File | FormData) => {
+    if (file instanceof FormData) {
+      return api.post("/documents", file, {
+        headers: {
+          "Content-Type": "multipart/form-data",
+        },
+      });
+    }
     const formData = new FormData();
     formData.append("file", file);
 
-    return api.post("/documents/upload", formData, {
+    return api.post("/documents", formData, {
       headers: {
         "Content-Type": "multipart/form-data",
       },
@@ -73,7 +73,7 @@ export const documentAPI = {
 
 export const simulationAPI = {
   run: (profile: any) =>
-    api.post("/simulation/run", profile),
+    api.post("/simulation", profile),
 };
 
 /* --------------------------------
@@ -81,8 +81,8 @@ export const simulationAPI = {
 -------------------------------- */
 
 export const deductionAPI = {
-  analyze: (userId: number) =>
-    api.get(`/deductions/analyze/${userId}`),
+  analyze: (userId: number = 1) =>
+    api.get(`/deductions?userId=${userId}`),
 };
 
 export default api;
