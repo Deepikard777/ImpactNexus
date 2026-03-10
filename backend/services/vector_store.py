@@ -10,8 +10,7 @@ import glob
 # Initialize embeddings
 embeddings = HuggingFaceEmbeddings(
     model_name="sentence-transformers/all-MiniLM-L6-v2",
-    model_kwargs={"device": "cpu"},
-    cache_folder="C:/Users/DEEPIKA/.cache/huggingface"
+    model_kwargs={"device": "cpu"}
 )
 
 _vector_store = None

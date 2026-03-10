@@ -4,7 +4,7 @@ from fastapi.staticfiles import StaticFiles
 
 from database import engine
 from models import Base
-from routers import chat, documents, simulation, profile
+from routers import chat, documents, simulation, profile, deductions
 
 import os
 
@@ -39,6 +39,7 @@ app.include_router(chat.router, prefix="/api/chat", tags=["Chat"])
 app.include_router(profile.router, prefix="/api/profile", tags=["Profile"])
 app.include_router(documents.router, prefix="/api/documents", tags=["Documents"])
 app.include_router(simulation.router, prefix="/api/simulation", tags=["Simulation"])
+app.include_router(deductions.router, prefix="/api/deductions", tags=["Deductions"])
 
 
 @app.get("/")
